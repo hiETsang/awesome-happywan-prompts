@@ -96,4 +96,4 @@ Static eye-level close-up of a ceramic cup on a dark counter beside a window. An
 
 Time each request from submission to completion and record credits charged, whether the spoon ring lines up with the stop, and any hand or cup deformation. One pair describes those takes. Run additional pairs before drawing a general conclusion.
 
-[Open HappyWan Prime](https://happywanhub.com/happywan-prime?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=standard_prime#generator)
+[Open HappyWan Prime](https://happywanhub.com/happywan-prime?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=standard_prime)

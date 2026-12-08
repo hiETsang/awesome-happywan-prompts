@@ -11,6 +11,7 @@
 | Watch | What to try |
 | --- | --- |
 | [A Night at the Market · 5 s](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=night_market#example) | Hear one spoken line over the wok sizzle. Click **Use this prompt** on the same page to load the original text. |
+| [Creator pick · Alpine Granny vs. the Grim Reaper](https://x.com/EHuanglu/status/2129366841030328730) | Watch how the scene introduces two opposite personalities and gives the audience time to read each reaction. See the prompt reference in the [story index](cases/stories.md). |
 | [The Clockmaker · 45 s](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Film%20studios%20and%20a%2045-second) | Watch five timed shots and two spoken lines. Compare the published prompt with the source's cut and dialogue measurements. |
 | [A Cold Brew Commercial · 15 s](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Marketing%20agencies) | Start with a single packshot. Try a macro shot, a hand interaction, and a final product reveal. |
 | [Lighthouse Keyframes and Extension](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Previs%20with%20keyframes) | See how two stills set the start and finish. Extend the result and inspect the seam. |
