@@ -2,25 +2,30 @@
 
 **200 HappyWan video examples from creators and provider demos, plus copy-ready prompts you can customize.** Includes 45-second stories with sound, product shots, first/last frames, reference workflows, edits, extensions, and Standard vs Prime tests.
 
-[![A lantern-lit night market from the actual five-second HappyWanHub clip](assets/night-market.jpg)](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=hero_cover#example)
+![Five-second animated preview of the HappyWanHub night market clip](assets/night-market.gif)
 
-**[Watch with sound & remix on HappyWanHub](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=hero_remix#example)** · **[Copy a starter prompt](STARTERS.md)** · **[Browse all 200 cases](#browse-the-200-cases)**
+**[Watch all 200 examples with audio](https://hietsang.github.io/awesome-happywan-prompts/)** · **[Try HappyWan on HappyWanHub](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=hero_remix#generator)** · **[Copy a starter prompt](STARTERS.md)**
 
-## Start here
+## Preview the clips
 
-| Watch | What to try |
-| --- | --- |
-| [A Night at the Market · 5 s](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=night_market#example) | Hear one spoken line over the wok sizzle. Click **Use this prompt** on the same page to load the original text. |
-| [Creator pick · Alpine Granny vs. the Grim Reaper](https://x.com/EHuanglu/status/2129366841030328730) | Watch how the scene introduces two opposite personalities and gives the audience time to read each reaction. See the prompt reference in the [story index](cases/stories.md). |
-| [The Clockmaker · 45 s](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Film%20studios%20and%20a%2045-second) | Watch five timed shots and two spoken lines. Compare the published prompt with the source's cut and dialogue measurements. |
-| [A Cold Brew Commercial · 15 s](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Marketing%20agencies) | Start with a single packshot. Try a macro shot, a hand interaction, and a final product reveal. |
-| [Lighthouse Keyframes and Extension](https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/#:~:text=Previs%20with%20keyframes) | See how two stills set the start and finish. Extend the result and inspect the seam. |
-| [A Park Bench Across Two Models · 15 s](https://sceneos.io/kb/happywan/#:~:text=Our%20stress%20test) | Compare the same prompt on HappyWan and Seedance 2.5, watching how the cast holds as the frame widens. |
-| [45-second story and 5-second rehearsal](STARTERS.md#the-last-customer) | Copy an original pair of prompts for a quiet closing-time mystery. Render the five-second beat to check the line and the doorbell before trying the full scene. |
+Click a frame to open its video in the gallery. The original post or prompt is linked alongside each player.
+
+<table>
+<tr>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-001"><img src="https://pbs.twimg.com/amplify_video_thumb/2129364339929083904/img/8J6-1aPlFqQFgYnB.jpg" alt="Alpine granny vs. the Grim Reaper" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-001">Alpine granny vs. the Grim Reaper</a></td>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-016"><img src="https://pbs.twimg.com/amplify_video_thumb/2129503262181380096/img/rOjq5wyEA5Ec49Kr.jpg" alt="Skyscraper dive and looping orbit" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-016">Skyscraper dive and looping orbit</a></td>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-093"><img src="https://pbs.twimg.com/amplify_video_thumb/2129374651738677249/img/HlbWDatD-00v0g-T.jpg" alt="Multimodal reference on the beat" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-093">Multimodal reference on the beat</a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-123"><img src="https://pbs.twimg.com/amplify_video_thumb/2129295335746904064/img/MnS0vS3v6e3sWk7y.jpg" alt="Turkish dialogue and regional accents" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-123">Turkish dialogue and regional accents</a></td>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-147"><img src="https://pbs.twimg.com/amplify_video_thumb/2129196991586443264/img/0qpBTsnDoKydh5ni.jpg" alt="Stylized animated short" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#X-147">Stylized animated short</a></td>
+<td width="33%"><a href="https://hietsang.github.io/awesome-happywan-prompts/#P-16"><img src="https://wanapi.app/media/happywan-prime/sample-1.webp" alt="HappyWan Prime portrait demo" width="240"></a><br><a href="https://hietsang.github.io/awesome-happywan-prompts/#P-16">HappyWan Prime portrait demo</a></td>
+</tr>
+</table>
 
 ### Your first five seconds
 
-Copy the prompt below, open the generator, and choose **HappyWan Standard · Text to video · 5 s · 480p · 16:9 · Sound on**. Replace the shop, one sound, and the line to make your version. This is the prompt for the cover clip.
+Copy the prompt below, open the generator, and choose **HappyWan Standard · Text to video · 5 s · 480p · 16:9 · Sound on**. Replace the shop, one sound, and the line to make your version. This is the prompt for the night market clip above.
 
 ```text
 Shot 1: wide shot of a lantern-lit night market at dusk, warm crowd noise. Shot 2: close-up of a cook tossing noodles in a flaming wok, loud sizzling. A young woman tastes the noodles and smiles: "This is perfect."
@@ -29,6 +34,8 @@ Shot 1: wide shot of a lantern-lit night market at dusk, warm crowd noise. Shot 
 [Open the HappyWanHub generator](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=five_second_starter#generator) · [HappyWanHub API docs](https://happywanhub.com/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=api_docs)
 
 ## Browse the 200 cases
+
+[Open the playable gallery](https://hietsang.github.io/awesome-happywan-prompts/) or use the source index below.
 
 - [Provider demos and HappyWanHub renders](cases/providers.md) · **31**
 - [Long takes and multi-shot stories](cases/stories.md) · **49**

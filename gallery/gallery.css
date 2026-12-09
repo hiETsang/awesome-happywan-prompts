@@ -1,0 +1,63 @@
+/*
+ * [INPUT]: index.html 的筛选控件与 gallery.js 渲染的原生播放器。
+ * [OUTPUT]: 响应式案例网格与统一的播放、聚焦和来源链接样式。
+ * [POS]: GitHub Pages 案例库的展示层。
+ * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ */
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f5f1e7;
+  background: #151512;
+  --muted: #beb8ac;
+  --line: #3d3a32;
+  --accent: #ffd07f;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+a { color: var(--accent); }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.site-header, main { width: min(1180px, calc(100% - 36px)); margin-inline: auto; }
+.site-header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.site-header { justify-content: space-between; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 750; color: inherit; text-decoration: none; }
+.brand span, .intro, #status, .meta, .note { color: var(--muted); }
+.button, #more {
+  display: inline-block;
+  background: var(--accent);
+  border: 0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #24180a;
+  font-weight: 700;
+  text-decoration: none;
+}
+main { padding-block: 40px 60px; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 4rem); letter-spacing: -.055em; line-height: 1.08; }
+.intro { margin-block: 12px 30px; }
+.filters { display: flex; flex-wrap: wrap; gap: 14px; }
+label { display: grid; gap: 7px; font-weight: 650; }
+label:first-child { flex: 1; min-width: 225px; }
+input, select {
+  background: #211f1b;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-height: 44px;
+  padding-inline: 12px;
+  max-width: 100%;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); background: #201f1b; border-radius: 12px; overflow: hidden; }
+.card:target { border-color: var(--accent); }
+.preview { position: relative; display: grid; width: 100%; aspect-ratio: 16 / 9; background: #292621; place-items: center; }
+.preview img, .preview video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.play { position: relative; padding: 9px 14px; border-radius: 999px; border: 1px solid #eee8db; background: #171610ec; color: inherit; }
+.info { padding: 15px; }
+.meta, .note { margin-block: 0 7px; font-size: .875rem; }
+h2 { margin-block: 0 9px; font-size: 1.12rem; line-height: 1.35; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 13px; font-size: .88rem; }
+#more { margin-top: 22px; }

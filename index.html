@@ -1,0 +1,51 @@
+<!doctype html>
+<!--
+[INPUT]: cases/index.csv 经 gallery/gallery.js 读取，gallery/gallery.css 提供布局。
+[OUTPUT]: GitHub Pages 案例播放器入口，公开案例搜索与分类。
+[POS]: 仓库 README 的可播放案例链接落点。
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch and search 200 HappyWan and HappyWan Prime video examples with their original sources.">
+  <meta name="robots" content="noindex">
+  <title>HappyWan Video Examples</title>
+  <link rel="stylesheet" href="gallery/gallery.css">
+  <script type="module" src="gallery/gallery.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">HappyWanHub<span> / Examples</span></a>
+    <nav aria-label="Primary">
+      <a href="https://github.com/hiETsang/awesome-happywan-prompts">GitHub</a>
+      <a class="button" href="https://happywanhub.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_happywan_prompts&amp;utm_content=gallery_header#generator">Try HappyWan</a>
+    </nav>
+  </header>
+  <main>
+    <h1>HappyWan video examples</h1>
+    <p class="intro">Watch real clips. Find the original prompt or see how the shot was made.</p>
+    <div class="filters">
+      <label for="search">Search examples
+        <input id="search" type="search" placeholder="Title, creator or case ID">
+      </label>
+      <label for="group">Category
+        <select id="group">
+          <option value="">All cases</option>
+          <option value="providers">Provider and studio demos</option>
+          <option value="stories">Long takes and stories</option>
+          <option value="action">Action and VFX</option>
+          <option value="workflows">References, edits and extensions</option>
+          <option value="sound">Dialogue, audio and animation</option>
+          <option value="comparisons">Model comparisons</option>
+        </select>
+      </label>
+    </div>
+    <p id="status" role="status">Loading examples…</p>
+    <div id="examples" class="grid"></div>
+    <button id="more" type="button" hidden>Load more examples</button>
+    <noscript>Browse the <a href="https://github.com/hiETsang/awesome-happywan-prompts#browse-the-200-cases">case index on GitHub</a> to view sources.</noscript>
+  </main>
+</body>
+</html>

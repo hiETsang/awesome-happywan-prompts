@@ -36,7 +36,7 @@ Shot 1: wide shot of a lantern-lit night market at dusk, warm crowd noise. Shot 
 
 **Change one thing.** Replace the wok with another food-making action and name the sound it should make.
 
-[Watch the real clip and load the original prompt](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=night_market_starter#example)
+[Watch the clip](https://hietsang.github.io/awesome-happywan-prompts/#P-01) · [Try the prompt in HappyWanHub](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=night_market_starter#generator)
 
 ## A 15-second vertical coffee ad
 

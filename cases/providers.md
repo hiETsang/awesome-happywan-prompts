@@ -6,7 +6,7 @@ Open the source for the sample and settings. Read the source's asset requirement
 
 | Case | Publisher | What to try | Source |
 | --- | --- | --- | --- |
-| P-01 · A Night at the Market | HappyWanHub | Exact prompt and one-click reuse. Standard · text to video · 5 s · 480p · 16:9 · sound on. | [Demo and settings](https://happywanhub.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_happywan_prompts&utm_content=case_night_market#example) |
+| P-01 · A Night at the Market | HappyWanHub | Original prompt in the starter guide. Standard · text to video · 5 s · 480p · 16:9 · sound on. | [Demo and settings](https://hietsang.github.io/awesome-happywan-prompts/#P-01) |
 | P-02 · 45-second lantern market on giant turtles | fal | Timed fantasy sequence with one recurring lead and separate ambient sound cues. | [Demo and settings](https://fal.ai/happy-wan#:~:text=The%20lantern%20market%20on%20the%20turtles) |
 | P-03 · Gravity flipping through a monastery | fal | Third-person game camera, vertical surfaces and costume continuity. | [Demo and settings](https://fal.ai/happy-wan#:~:text=The%20gravity%20monk) |
 | P-04 · Storm at sea with a giant serpent | fal | Build scale through alternating wide shots and close reactions. | [Demo and settings](https://fal.ai/happy-wan#:~:text=The%20sea%20serpent) |
